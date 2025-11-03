@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Reference: W3C. (2023). HTML Character Encoding. https://www.w3.org/International/questions/qa-html-encoding-declarations -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Reference: Google Developers. (2023). Responsive Web Design Basics. https://developers.google.com/web/fundamentals/design-and-ux/responsive -->
+    <title>Our Services - Sengwayo Plumbing and Projects</title>
+    <meta name="description" content="Comprehensive plumbing services including emergency repairs, installations, maintenance, and renovations in Pretoria.">
+    <!-- Reference: Mozilla Developer Network. (2023). Meta tags. https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <!-- Reference: Font Awesome. (2023). Icon Library. https://fontawesome.com/ -->
+</head>
+<body>
+    <!-- Reference: W3C. (2023). HTML5 Semantic Elements. https://www.w3.org/TR/html52/semantics.html -->
+    <header class="header">
+        <nav class="nav">
+            <!-- Reference: WAI-ARIA. (2023). Navigation Landmark. https://www.w3.org/WAI/ARIA/apg/patterns/landmarks/ -->
+            <div class="nav-brand">
+                <h2>Sengwayo Plumbing</h2>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <!-- Reference: WAI-ARIA. (2023). Accessible Button Labels. https://www.w3.org/WAI/ARIA/apg/patterns/button/ -->
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html" class="active">Services</a></li>
+                <!-- Reference: Nielsen Norman Group. (2023). Navigation Design. https://www.nngroup.com/articles/navigation-menus/ -->
+                <li><a href="enquiry.html">Enquiry</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <!-- Reference: Baymard Institute. (2023). Page Header Design Patterns. https://baymard.com/blog/page-header-design -->
+        <div class="container">
+            <h1>Our Plumbing Services</h1>
+            <p>Comprehensive solutions for all your plumbing needs</p>
+        </div>
+    </section>
+
+    <section class="services-tabs">
+        <div class="container">
+            <div class="tabs" role="tablist">
+                <!-- Reference: W3C. (2023). Tabbed Interfaces. https://www.w3.org/WAI/ARIA/apg/patterns/tabs/ -->
+                <button class="tab-button active" data-tab="emergency" role="tab" aria-selected="true" aria-controls="emergency">
+                    Emergency Services
+                </button>
+                <button class="tab-button" data-tab="installation" role="tab" aria-selected="false" aria-controls="installation">
+                    Installations
+                </button>
+                <button class="tab-button" data-tab="maintenance" role="tab" aria-selected="false" aria-controls="maintenance">
+                    Maintenance
+                </button>
+                <button class="tab-button" data-tab="renovation" role="tab" aria-selected="false" aria-controls="renovation">
+                    Renovations
+                </button>
+            </div>
+
+            <div class="tab-content active" id="emergency" role="tabpanel" aria-labelledby="emergency">
+                <!-- Reference: Smashing Magazine. (2023). Tab Content Design. https://www.smashingmagazine.com/2023/01/accessible-tab-component/ -->
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <h2>24/7 Emergency Plumbing Services</h2>
+                        <p>We understand that plumbing emergencies can happen at any time. That's why we offer round-the-clock emergency services to address urgent plumbing issues quickly and efficiently.</p>
+                        <ul>
+                            <!-- Reference: Nielsen Norman Group. (2023). List Design Best Practices. https://www.nngroup.com/articles/using-bullet-point-lists/ -->
+                            <li><i class="fas fa-check"></i> Burst pipe repairs</li>
+                            <li><i class="fas fa-check"></i> Severe leak detection and repair</li>
+                            <li><i class="fas fa-check"></i> Blocked drain emergency clearance</li>
+                            <li><i class="fas fa-check"></i> Water heater emergencies</li>
+                            <li><i class="fas fa-check"></i> Gas leak detection and repair</li>
+                        </ul>
+                        <div class="service-price">
+                            <!-- Reference: UX Collective. (2023). Pricing Display Patterns. https://uxdesign.cc/designing-pricing-tables-that-convert-7-tips-and-best-practices-47c15f0b02b5 -->
+                            <h3>Emergency Call-out Fee: R450</h3>
+                            <p>Includes initial assessment and first hour of labor</p>
+                        </div>
+                    </div>
+                    <div class="tab-image">
+                        <!-- Reference: Google Developers. (2023). Image Optimization. https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/image-optimization -->
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Emergency plumbing service" 
+                             class="gallery-image"
+                             loading="lazy">
+                        <!-- Reference: Web.dev. (2023). Lazy Loading Images. https://web.dev/lazy-loading/ -->
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="installation" role="tabpanel" aria-labelledby="installation" hidden>
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <h2>Professional Plumbing Installations</h2>
+                        <p>From new construction to upgrades, we provide professional installation services for all types of plumbing systems.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Complete bathroom installations</li>
+                            <li><i class="fas fa-check"></i> Kitchen plumbing installations</li>
+                            <li><i class="fas fa-check"></i> Water heater installation</li>
+                            <li><i class="fas fa-check"></i> Pipe system installation</li>
+                            <li><i class="fas fa-check"></i> Fixture and faucet installation</li>
+                        </ul>
+                        <div class="service-price">
+                            <h3>Starting from R850</h3>
+                            <p>Price varies based on project scope and materials</p>
+                        </div>
+                    </div>
+                    <div class="tab-image">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Plumbing installation" 
+                             class="gallery-image"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="maintenance" role="tabpanel" aria-labelledby="maintenance" hidden>
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <h2>Preventive Maintenance Services</h2>
+                        <p>Regular maintenance can prevent costly repairs and extend the life of your plumbing systems.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Routine plumbing inspections</li>
+                            <li><i class="fas fa-check"></i> Drain cleaning and maintenance</li>
+                            <li><i class="fas fa-check"></i> Water pressure adjustment</li>
+                            <li><i class="fas fa-check"></i> Leak detection services</li>
+                            <li><i class="fas fa-check"></i> Water heater maintenance</li>
+                        </ul>
+                        <div class="service-price">
+                            <h3>Starting from R350</h3>
+                            <p>Maintenance packages available for regular service</p>
+                        </div>
+                    </div>
+                    <div class="tab-image">
+                        <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Plumbing maintenance" 
+                             class="gallery-image"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="renovation" role="tabpanel" aria-labelledby="renovation" hidden>
+                <div class="tab-content-grid">
+                    <div class="tab-text">
+                        <h2>Bathroom & Kitchen Renovations</h2>
+                        <p>Transform your space with our professional renovation services, combining functionality with modern design.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Complete bathroom renovations</li>
+                            <li><i class="fas fa-check"></i> Kitchen plumbing upgrades</li>
+                            <li><i class="fas fa-check"></i> Fixture replacement and upgrades</li>
+                            <li><i class="fas fa-check"></i> Pipe rerouting for new layouts</li>
+                            <li><i class="fas fa-check"></i> Water-efficient system upgrades</li>
+                        </ul>
+                        <div class="service-price">
+                            <h3>Starting from R15,000</h3>
+                            <p>Free consultation and quote for renovation projects</p>
+                        </div>
+                    </div>
+                    <div class="tab-image">
+                        <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                             alt="Bathroom renovation" 
+                             class="gallery-image"
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <!-- Reference: HubSpot. (2023). Call-to-Action Design Best Practices. https://blog.hubspot.com/marketing/call-to-action-examples -->
+        <div class="container">
+            <h2>Ready to Get Started?</h2>
+            <p>Contact us today for a free consultation and quote</p>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                <a href="enquiry.html" class="btn btn-secondary">Service Enquiry</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <!-- Reference: W3C. (2023). HTML5 Footer Element. https://www.w3.org/TR/html52/sections.html#the-footer-element -->
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sengwayo Plumbing</h3>
+                    <p>Professional plumbing services in Pretoria and surrounding areas.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> 079 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@sengwayoplumbing.co.za</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sengwayo Plumbing and Projects. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <!-- Reference: MDN Web Docs. (2023). JavaScript Best Practices. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide -->
+     <!-- Link to JavaScript -->
+</body>
+</html>

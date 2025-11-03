@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Service Enquiry - Sengwayo Plumbing and Projects</title>
+    <meta name="description" content="Get a quote for our plumbing services. Enquire about emergency repairs, installations, maintenance, or renovations in Pretoria.">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Sengwayo Plumbing</h2>
+            </div>
+            <button class="menu-toggle" aria-label="Toggle menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="enquiry.html" class="active">Enquiry</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>Service Enquiry</h1>
+            <p>Get a quote for our professional plumbing services</p>
+        </div>
+    </section>
+
+    <section class="enquiry-form-section">
+        <div class="container">
+            <div class="form-container">
+                <form id="enquiryForm" class="enquiry-form">
+                    <div class="form-group">
+                        <label for="service_type" class="form-label">Service Required *</label>
+                        <select id="service_type" name="service_type" class="form-control" required>
+                            <option value="">Select a service</option>
+                            <option value="emergency">Emergency Repair</option>
+                            <option value="installation">Installation</option>
+                            <option value="maintenance">Maintenance</option>
+                            <option value="renovation">Renovation</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="full_name" class="form-label">Full Name *</label>
+                        <input type="text" id="full_name" name="full_name" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email Address *</label>
+                        <input type="email" id="email" name="email" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone" class="form-label">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" class="form-control" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address" class="form-label">Service Address *</label>
+                        <input type="text" id="address" name="address" class="form-control" required placeholder="Street address, Pretoria">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="urgency" class="form-label">Urgency Level</label>
+                        <select id="urgency" name="urgency" class="form-control">
+                            <option value="routine">Routine (Within 1 week)</option>
+                            <option value="soon">Soon (Within 2-3 days)</option>
+                            <option value="urgent">Urgent (Within 24 hours)</option>
+                            <option value="emergency">Emergency (Immediate)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description" class="form-label">Service Description *</label>
+                        <textarea id="description" name="description" class="form-control" rows="5" required placeholder="Please describe the plumbing issue or service required..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget" class="form-label">Estimated Budget</label>
+                        <select id="budget" name="budget" class="form-control">
+                            <option value="">Select budget range</option>
+                            <option value="under-1000">Under R1,000</option>
+                            <option value="1000-5000">R1,000 - R5,000</option>
+                            <option value="5000-15000">R5,000 - R15,000</option>
+                            <option value="over-15000">Over R15,000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" value="yes">
+                            <span class="checkmark"></span>
+                            Send me maintenance tips and special offers
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Enquiry</button>
+                </form>
+
+                <div class="form-info">
+                    <h3>What Happens Next?</h3>
+                    <div class="info-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Submit Your Enquiry</h4>
+                                <p>Fill out this form with your service requirements</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>We Contact You</h4>
+                                <p>We'll call you within 2 hours to discuss details</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Get Your Quote</h4>
+                                <p>Receive a detailed quote and schedule your service</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="emergency-contact">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Emergency?</h4>
+                        <p>For immediate assistance, call us directly:</p>
+                        <a href="tel:0791234567" class="emergency-phone">079 123 4567</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sengwayo Plumbing</h3>
+                    <p>Professional plumbing services in Pretoria and surrounding areas.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> 079 123 4567</p>
+                    <p><i class="fas fa-envelope"></i> info@sengwayoplumbing.co.za</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sengwayo Plumbing and Projects. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
